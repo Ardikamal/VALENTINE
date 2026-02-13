@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>💘 Quiz Valentine</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Musik (auto play setelah quiz mulai) -->
+<audio id="bgMusic" loop>
+  <source src="valentine.mp3" type="audio/mpeg">
+</audio>
+
+<!-- Quiz Section -->
+<section id="quizSection">
+  <div class="center-box">
+    <h1>QUIZ CINTA 💖</h1>
+    <div id="questionBox"></div>
+    <div id="options"></div>
+  </div>
+</section>
+
+<!-- Coming Soon -->
+<div id="comingSoon" class="hidden">
+  <img src="chocolate_comingsoon.png" alt="COMING SOON" class="choco-img">
+  <p class="coming-text">COMING SOON :)</p>
+</div>
+
+<!-- Result + Poem -->
+<div id="result" class="hidden">
+  <h2>YEAY! SEMUA BENAR SAYANGKU🎉</h2>
+  <p class="valentine-poem">
+    Aku ingin mencintaimu dengan sepenuh hasrat,<br>
+    Bukan sekadar kata-kata yang lewat di bibirku saja.<br><br>
+
+    Aku ingin menuliskan namamu di setiap nafas,<br>
+    Seperti kata <em>Aku</em> Yang <em>Tak</em> Henti ingin hiiup bersamamu hingga tuntas.<br><br>
+
+    Karena cinta bukan soal sempat atau tidaknya tingkah dan rupa,<br>
+    tetapi tentang bagaimana aku memilihmu—<br>
+    berkali-kali, sampai akhir waktu yang menghentikannya di ujung sana.<br><br>
+
+    <strong>Ini Valentine kita Sayang... Tidak Ada Artinya Bagiku Sebetulunya, karena aku hanya mau merayakan apapun selamanya bersamamu hingga usai.</strong>
+  </p>
+  <button id="toGallery">Lihat Galeri ❤️</button>
+</div>
+
+<!-- Gallery -->
+<section id="gallerySection" class="hidden">
+  <h2>KENANGAN KITA 📸</h2>
+  <div id="photos"></div>
+  <button id="openLetterBtn">Buka Surat Cinta 💌</button>
+  <button id="restartBtn">↻ Ulangi Quiz</button>
+</section>
+<!-- Sound Effects -->
+<audio id="rightSound" src="click-right.mp3"></audio>
+<audio id="wrongSound" src="click-wrong.mp3"></audio>
+<audio id="tickSound" src="timer-tick.mp3"></audio>
+<!-- Love Letter (Modal) -->
+<div id="letterModal" class="modal hidden">
+  <div class="modal-content">
+    <span id="closeLetterBtn">&times;</span>
+    <h2>SURAT CINTA ❤️</h2>
+    <p>
+      Kamu adalah satu-satunya tempat di mana akhirnya, aku akan pulang dan menetap.<br>
+      Cinta yang membuat aku tersenyum dalam luka, dan kembali hidup dengan warnanya💖✨
+    </p>
+  </div>
+</div>
+<button id="shareWA">Share ke WhatsApp</button>
+<button id="shareIG">Share ke Instagram</button>
+<script src="script.js"></script>
+</body>
+</html>
